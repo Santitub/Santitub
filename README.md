@@ -32,13 +32,13 @@ Soy un apasionado de la **programación**, la **inteligencia artificial**, el **
 
 <p align="center">
   <img 
-    src="https://github-readme-stats.vercel.app/api/top-langs?username=Santitub&show_icons=true&locale=en&layout=compact" 
+    src="https://github-stats-extended.vercel.app/api/top-langs?username=Santitub&show_icons=true&locale=en&layout=compact" 
     alt="Santitub Top Languages" 
     width="500" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Santitub&show_icons=true&hide=commits" alt="Santitub GitHub Stats" />
+  <img src="https://github-stats-extended.vercel.app/api?username=Santitub&show_icons=true&hide=commits" alt="Santitub GitHub Stats" />
 </p>
 
 ## 📫 ¿Cómo contactarme?
